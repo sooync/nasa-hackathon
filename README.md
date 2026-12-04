@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://chosooy.github.io/nasa-hackathon/dashboard/"><img src="assets/preview/live-dashboard-button.png" width="80%" alt="▶ Open the Live Dashboard"></a>
+  <a href="https://team-kook.vercel.app/dashboard/"><img src="assets/preview/live-dashboard-button.png" width="80%" alt="▶ Open the Live Dashboard"></a>
 </p>
 
 <div align="center">

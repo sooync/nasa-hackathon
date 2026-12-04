@@ -29,7 +29,7 @@ Team Kook · Sooyeon Cho, Haejun Paik, Dahyun Lee
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="https://chosooy.github.io/nasa-hackathon/dashboard/"><img src="assets/preview/dashboard.jpg" width="260" alt="Live dashboard"></a><h3><a href="https://chosooy.github.io/nasa-hackathon/dashboard/">▶ Live dashboard</a></h3></td>
+<td align="center" width="33%"><a href="https://team-kook.vercel.app/dashboard/"><img src="assets/preview/dashboard.jpg" width="260" alt="Live dashboard"></a><h3><a href="https://chosooy.github.io/nasa-hackathon/dashboard/">▶ Live dashboard</a></h3></td>
 <td align="center" width="33%"><a href="https://chosooy.github.io/nasa-hackathon/test/"><img src="assets/preview/test-bench.jpg" width="260" alt="Test bench"></a><h3><a href="https://chosooy.github.io/nasa-hackathon/test/">▶ Test bench</a></h3></td>
 <td align="center" width="33%"><a href="docs/project-demonstration.pdf"><img src="assets/preview/slides.jpg" width="260" alt="Slides (PDF)"></a><h3><a href="docs/project-demonstration.pdf">Slides (PDF)</a></h3></td>
 </tr>
